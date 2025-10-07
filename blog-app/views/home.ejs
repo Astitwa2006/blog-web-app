@@ -1,0 +1,16 @@
+<%- include("partials/header") %>
+<h1 class="mb-4">All Posts</h1>
+<div class="row">
+  <% posts.forEach(post => { %>
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title"><%= post.title %></h5>
+          <p class="card-text"><%= post.content.substring(0, 100) %>...</p>
+          <a href="/posts/<%= post.id %>" class="btn btn-primary btn-sm">Read More</a>
+        </div>
+      </div>
+    </div>
+  <% }) %>
+</div>
+<%- include("partials/footer") %>
